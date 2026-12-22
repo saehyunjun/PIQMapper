@@ -9,7 +9,7 @@ A page where a person picks one of three snow globes, builds a scene inside it, 
 
 This is a copy of the globe maker from `~/memory-objects` on Aaron's Mac (commit `4693924`, 2026-12-22). Claude rebuilt it from that session's history because the Mac was offline. Bundled the same way, it gives a `globe.js` byte-for-byte equal to the published one, and `globe.css` is the same too. The page, styles, and modules in `web/globe/` keep their original paths, so changes can be copied back.
 
-Written for this repo, and not in the original: `server.mjs`, `package.json`, `tests/ball.jpg`, `scripts/build-site.mjs`, `vercel.json`, this file, and the first lines of `tests/globe.mjs` (how it starts the server and the browser, and running one size at a time).
+Written for this repo, and not in the original: `server.mjs`, `package.json`, `tests/ball.jpg`, `scripts/build-site.mjs`, `.github/workflows/pages.yml`, this file, and the first lines of `tests/globe.mjs` (how it starts the server and the browser, and running one size at a time).
 
 Not here: the rest of that project, the scripts that build the phone page, and Aaron's 11 object models. The models are family media. Never add them, or family photos, to this repo.
 
@@ -20,7 +20,7 @@ Not here: the rest of that project, the scripts that build the phone page, and A
 | Install | `npm install`, then `npx playwright install chromium` if Playwright has no browser |
 | Run | `npm run dev`, then open http://localhost:5391/globe.html |
 | Syntax check | `npm run check` |
-| Build the public site | `npm run build` writes `dist/`. Vercel runs the same script. Only Aaron decides when to publish |
+| Build the public site | `npm run build` writes `dist/`. Every push to `main` publishes it to GitHub Pages, so only Aaron merges |
 | Browser checks | `node tests/globe.mjs screenshots/<folder>`. Add `desktop` or `phone` to run one size. Set `CHROMIUM_PATH` to use another Chromium |
 
 The original passed 214 of 214 on Aaron's Mac. This copy passed 210 of 214 on 2026-12-22 on a cloud machine with no graphics card (105 of 107 at each size). The same two checks failed at both sizes, and both come from drawing 3D in software:
