@@ -1,0 +1,14 @@
+{
+  "name": "snow-globe-maker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "check": "node --check server.mjs && node --check tests/globe.mjs && for f in web/model.js web/globe/*.js; do node --check $f || exit 1; done",
+    "test": "node tests/globe.mjs screenshots/globe"
+  },
+  "devDependencies": {
+    "@fontsource/rubik": "5.3.1",
+    "playwright": "1.63.0"
+  }
+}

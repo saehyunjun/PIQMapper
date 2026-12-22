@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Snow globe maker</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/globe/globe.css">
+<script type="importmap">{"imports":{"three":"/vendor/three.module.js","three/addons/":"/vendor/"}}</script>
+</head>
+<body>
+<header>
+  <a class="button" id="home" href="/">Memory Objects</a>
+  <h1>Snow globe maker</h1>
+</header>
+<div id="maker">
+  <section id="stage" aria-label="Your snow globe" tabindex="0">
+    <div id="labels" hidden></div>
+    <img id="guide" alt="" hidden>
+    <p id="note" role="status"></p>
+    <div id="tools">
+      <button type="button" id="shake">Shake It</button>
+      <button type="button" id="apart" aria-pressed="false">Take It Apart</button>
+      <button type="button" id="undo">Undo</button>
+      <button type="button" id="redo">Redo</button>
+    </div>
+  </section>
+  <section id="side">
+    <div id="tabs" role="tablist" aria-label="What to change"></div>
+    <div id="panel" role="tabpanel" tabindex="-1"></div>
+  </section>
+</div>
+<script type="module" src="/globe/app.js"></script>
+</body>
+</html>
