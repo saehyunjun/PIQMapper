@@ -22,7 +22,12 @@ Not here: the rest of that project, the scripts that build the phone page, and A
 | Syntax check | `npm run check` |
 | Browser checks | `node tests/globe.mjs screenshots/<folder>`. Add `desktop` or `phone` to run one size. Set `CHROMIUM_PATH` to use another Chromium |
 
-The original passed 214 of 214 on Aaron's Mac. Results for this copy are being added.
+The original passed 214 of 214 on Aaron's Mac. This copy passed 210 of 214 on 2026-12-22 on a cloud machine with no graphics card (105 of 107 at each size). The same two checks failed at both sizes, and both come from drawing 3D in software:
+
+- `a frame with 1,200 flakes takes under 34 ms`: 67 ms on phone, 133 ms on desktop.
+- `no errors`: only the browser's own "GPU stall due to ReadPixels" warnings, set off by the test's screenshots.
+
+Expect those two on such a machine, and no others. Read the text of a `no errors` failure, because a new error would show there too. This copy has not been run on a computer with a graphics card. Without one, a run takes several minutes, so run `desktop` and `phone` at the same time.
 
 ## Files
 
