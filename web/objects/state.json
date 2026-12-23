@@ -1,0 +1,13 @@
+{ "objects": [
+  {"id": "2e756a66dc0b", "name": "Dole Whip", "pic": "/objects/2e756a66dc0b/picture.webp", "versions": [{"file": "model.glb"}]},
+  {"id": "0dec96df3039", "name": "Sea lion", "pic": "/objects/0dec96df3039/picture.webp", "versions": [{"file": "model.glb"}]},
+  {"id": "fc665d5efbd1", "name": "Police pup sunglasses", "pic": "/objects/fc665d5efbd1/picture.webp", "versions": [{"file": "model.glb"}]},
+  {"id": "f344123ffd87", "name": "Dog on the pier", "pic": "/objects/f344123ffd87/picture.webp", "versions": [{"file": "model.glb"}]},
+  {"id": "12b1b25fcb3f", "name": "Golden Gate Bridge tower", "pic": "/objects/12b1b25fcb3f/picture.webp", "versions": [{"file": "model.glb", "mode": "guide"}]},
+  {"id": "facd860f3b3a", "name": "Biltmore bottle", "pic": "/objects/facd860f3b3a/picture.webp", "versions": [{"file": "model.glb", "mode": "guide"}]},
+  {"id": "0bd889cf5672", "name": "SkyStar Wheel", "pic": "/objects/0bd889cf5672/picture.webp", "versions": [{"file": "model.glb", "mode": "guide"}]},
+  {"id": "96d976b12e05", "name": "Gold picture frame", "pic": "/objects/96d976b12e05/picture.webp", "versions": [{"file": "model.glb", "mode": "guide"}]},
+  {"id": "52f5b7da0905", "name": "Crab platter", "pic": "/objects/52f5b7da0905/picture.webp", "versions": [{"file": "model.glb"}]},
+  {"id": "c74d2cb8a8b7", "name": "Wooden wave bench", "pic": "/objects/c74d2cb8a8b7/picture.webp", "versions": [{"file": "model.glb", "mode": "guide"}]},
+  {"id": "6510f8fe48e2", "name": "Drawing tablet", "pic": "/objects/6510f8fe48e2/picture.webp", "versions": [{"file": "model.glb", "mode": "guide"}]}
+] }

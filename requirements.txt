@@ -1,0 +1,12 @@
+torch==2.15.0
+torchvision==0.29.2
+transformers==5.27.1
+timm==1.0.32
+pillow==13.0.0
+pillow-heif==1.9.0
+huggingface_hub==2.8.0
+safetensors
+scipy
+trimesh==5.2.6
+shapely==2.2.0
+mapbox_earcut==2.1.0

@@ -2,12 +2,12 @@
 
 Written by Claude for Aaron on 2026-12-22, for Codex Astra 6.3 (high) or any other agent.
 
-Refine the interface of the snow globe maker. A person uses it to pick a globe, build a scene from 3D objects made from Aaron's photos of time with his children, and change the snow, base, glass, and light. All of it works today. The job is layout, hierarchy, states, and feel, on desktop and phone. Do not add features.
+Refine the interface of the snow globe maker. A person uses it to pick a globe, build a scene from 3D objects made from Aaron's photos, and change the snow, base, glass, and light. All of it works today. The job is layout, hierarchy, states, and feel, on desktop and phone. Do not add features.
 
 ### Start here
 
 1. Run `git status --short`. If there are changes you did not make, stop and tell Aaron.
-2. Create a branch from `patientlystudio/trusting-bell-zn63a2` named for yourself, such as `codex/globe-ui`. Until its pull request is merged, `main` does not hold this code.
+2. Create a branch from `main` named for yourself, such as `codex/globe-ui`.
 3. Read `AGENTS.md`, then `docs/GLOBE.md`.
 4. Run `npm install`, then `npm run dev`, and open http://localhost:5391/globe.html.
 5. Take "before" screenshots of all five tabs at 1440 x 900, 390 x 844, and 320 x 640.
@@ -28,7 +28,7 @@ Claude saw these in the published copy on 2026-12-22, in headless Chromium. Conf
 
 1. **Everything looks the same.** Tabs, options, actions, and the list of placed pieces are all the same rounded chip. Make each of those four read as a different kind of control.
 2. **Shake It looks selected.** It uses the same dark fill as the chosen tab and the chosen options. In Evening, Shake It and Put It Together are both filled, side by side. An action and a chosen state need different treatments.
-3. **The Scene tab is too long.** With a piece chosen, the panel is about 2,570 px tall at 390 px wide. It stacks the piece editor, ready-made scenes, placed pieces, 11 objects (on Aaron's Mac and the phone page only), ten drawn pieces, photos, and ground. Choosing a piece also pushes everything else down. Give it a clear order and make adding a piece and editing a piece separate moments.
+3. **The Scene tab is too long.** With a piece chosen, the panel is about 2,570 px tall at 390 px wide. It stacks the piece editor, ready-made scenes, placed pieces, 11 objects, ten drawn pieces, photos, and ground. Choosing a piece also pushes everything else down. Give it a clear order and make adding a piece and editing a piece separate moments.
 4. **The phone view is cramped.** The globe stays fixed over the top 52% of the screen, so the controls get less than half. At 390 px the four tool buttons run almost edge to edge. At 320 px Redo drops to a second row, the buttons cover the base, and All Objects wraps to two lines. Undo and Redo are candidates for icon buttons with accessible names.
 5. **Two placed pieces can have the same name.** A scene can list "Pine tree" more than once. A person cannot tell which is which before choosing one.
 6. **The globe pictures do not line up.** In Choose a Globe, the domed cylinder's two-line name pushes its drawing higher than the other two.
@@ -53,8 +53,8 @@ Smaller points: the Snow tab labels one slider twice ("Amount", then "How much")
 
 ### Do not
 
-- Do not publish or deploy anything. Push only to your own branch in this private repo.
-- Do not add family photos or 3D models to the repo.
+- Do not publish or deploy anything. Push only to your own branch. This repo is public, so everything you push can be read by anyone.
+- Do not add family photos or more 3D models to the repo.
 - Do not add a package or a framework.
 - Do not write new help text or taglines. If a label must change, list the old and new wording for Aaron.
 - Do not draw a border on one side only of a rounded box. Do not use italics.
@@ -73,7 +73,7 @@ node tests/globe.mjs screenshots/globe-ui
 
 ### Finish
 
-1. Add a phase for this work to `docs/GLOBE.md`.
+1. Add a phase for this work to `docs/GLOBE.md`, and update Status in `AGENTS.md`.
 2. Commit, push your branch, and open a draft pull request.
 3. Report the result first: what changed, before and after screenshots at 1440 and 390 px, check counts, wording changes, and anything you left undone. Use short, plain sentences.
 

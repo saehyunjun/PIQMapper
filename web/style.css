@@ -1,0 +1,58 @@
+:root { --paper: #f4f1ea; --ink: #1c1a17; --soft: #5c564c; --line: #cfc8ba; --card: #fffdf8; --accent: #b4381c; color-scheme: light; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.5 ui-rounded, "SF Pro Rounded", system-ui, sans-serif; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 32px; }
+h1 { font-size: 24px; margin: 0; }
+h2 { font-size: 34px; line-height: 1.15; margin: 0 0 16px; text-wrap: balance; }
+h3 { font-size: 22px; margin: 40px 0 12px; }
+main, #shelf { max-width: 1240px; margin: 0 auto; padding: 8px 32px 32px; }
+button, .button { font: inherit; font-weight: 600; min-height: 44px; padding: 8px 18px; border: 0; border-radius: 22px; background: #e5dfd2; color: var(--ink); cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; }
+button:hover, .button:hover { background: #d9d1c0; }
+button:disabled { opacity: .45; cursor: default; }
+button[aria-pressed="true"], #go, #new { background: var(--ink); color: var(--paper); }
+#go:not(:disabled) { background: var(--accent); color: #fff; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+input, textarea, select { font: inherit; color: inherit; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; width: 100%; }
+#notice { max-width: 1176px; margin: 0 auto 16px; padding: 14px 20px; background: #f7dcd3; border-radius: 12px; }
+#drop { display: grid; gap: 6px; place-content: center; text-align: center; min-height: 280px; padding: 24px; border: 3px dashed var(--line); border-radius: 24px; background: var(--card); cursor: pointer; }
+#drop.over { border-color: var(--accent); }
+#drop strong { font-size: 26px; line-height: 1.25; }
+#drop span { color: var(--soft); }
+#drop input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+#drop:focus-within { outline: 3px solid var(--accent); }
+#museum-grid, #shelf-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; }
+#museum-grid button { padding: 0; border-radius: 12px; overflow: hidden; aspect-ratio: 1; }
+#museum-grid img { width: 100%; height: 100%; object-fit: cover; }
+.tools, .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+#size-label { display: flex; align-items: center; gap: 10px; white-space: nowrap; }
+#hint { margin: 12px 0; color: var(--soft); min-height: 1.5em; }
+#stage { display: grid; place-items: center; background: #e5dfd2; border-radius: 18px; overflow: hidden; }
+#canvas { max-width: 100%; max-height: 54vh; touch-action: none; cursor: crosshair; }
+#stage.busy #canvas { cursor: progress; }
+#make { display: flex; gap: 16px; align-items: end; margin-top: 18px; }
+#make label { flex: 1; }
+label { font-weight: 600; } label input, label textarea, label select { font-weight: 400; margin-top: 4px; }
+#show { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(300px, 1fr); gap: 28px; }
+#viewer { position: relative; height: 68vh; min-height: 380px; border-radius: 24px; overflow: hidden; background: #e9e4d8; }
+#viewer canvas { display: block; }
+#viewer-text { position: absolute; inset: 0; margin: 0; display: grid; place-content: center; text-align: center; font-size: 24px; padding: 32px; pointer-events: none; }
+#card { display: grid; gap: 16px; align-content: start; }
+dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 4px 16px; } dt { color: var(--soft); } dd { margin: 0; }
+#colours { display: flex; height: 28px; border-radius: 8px; overflow: hidden; }
+#saved { margin: 0; min-height: 1.5em; color: var(--soft); }
+#guide { grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 28px; }
+#guide p { margin: 0 0 8px; max-width: 65ch; } #guide h3 { margin: 24px 0 10px; }
+#guide ul { margin: 0; padding: 0 0 0 22px; } #guide li { margin-bottom: 8px; } #guide a { color: inherit; overflow-wrap: anywhere; }
+#guide small { display: block; font-size: 16px; color: var(--soft); }
+#g-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; } #g-measures { gap: 10px 20px; }
+#shelf-grid button { flex-direction: column; justify-content: end; padding: 12px; border-radius: 18px; background: var(--card); min-height: 190px; line-height: 1.25; }
+#shelf-grid button[aria-current="true"] { box-shadow: 0 0 0 3px var(--ink); }
+#shelf-grid img { height: 116px; max-width: 100%; object-fit: contain; margin: auto; }
+#shelf-grid small { font-weight: 400; color: var(--soft); }
+@media (max-width: 760px) {
+  header { padding: 14px 16px; } main, #shelf { padding: 8px 16px 24px; } h2 { font-size: 28px; }
+  #show { grid-template-columns: minmax(0, 1fr); } #viewer { height: 56vh; min-height: 300px; }
+  #g-columns, #g-measures { grid-template-columns: minmax(0, 1fr); } #g-measures { gap: 0; } #g-measures dd { margin-bottom: 12px; }
+  #make { flex-direction: column; align-items: stretch; } #museum-grid, #shelf-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

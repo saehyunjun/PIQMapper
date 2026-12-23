@@ -3,3 +3,9 @@ screenshots/
 .DS_Store
 dist/
 .vercel/
+# The 3D engine, its weights, and everything made from family photos. Never commit.
+/library/
+/engine/
+/models/
+.venv/
+__pycache__/
