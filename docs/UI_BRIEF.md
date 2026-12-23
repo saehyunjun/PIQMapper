@@ -73,7 +73,7 @@ node tests/globe.mjs screenshots/globe-ui
 
 ### Finish
 
-1. Add a phase for this work to `docs/GLOBE.md`.
+1. Add a phase for this work to `docs/GLOBE.md`, and update Status in `AGENTS.md`.
 2. Commit, push your branch, and open a draft pull request.
 3. Report the result first: what changed, before and after screenshots at 1440 and 390 px, check counts, wording changes, and anything you left undone. Use short, plain sentences.
 

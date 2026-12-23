@@ -10,27 +10,25 @@ This repo and the site are public. Do not commit anything private.
 
 ## Status
 
-Update this section at the end of each piece of work.
+**Keep these notes current.** Aaron's rule: update this file in the same piece of work, before you report it done. Record status, decisions, problems worth knowing, and what is open. Each time, also edit for length: merge repeats, replace outdated lines, and cut finished work to one line. Never cut an open question, a risk, or a decision that still holds.
 
-- 2026-12-22: the maker was copied here and pull request 1 was merged.
-- 2026-12-22: the site went live on GitHub Pages. It loaded without errors at 1440 x 900 and 390 x 844. It has not been tried on a physical phone.
+- Done 2026-12-22: copied here, and live on GitHub Pages. Loads without errors at 1440 x 900 and 390 x 844. Not tried on a physical phone.
 - Not started: the 10 fixes in `docs/UI_BRIEF.md`.
 - Waiting for Aaron: whether any of his object models go on the public site. Until he says yes, none do.
 
 ## Publishing
 
-- `.github/workflows/pages.yml` runs on every push to `main`. The repo's Pages source must stay set to GitHub Actions.
-- The repo is public because GitHub would not run the job, or serve Pages, for it as a private repo on Aaron's account as it was on 2026-12-22.
-- The site sits in a subfolder, so `scripts/build-site.mjs` changes the addresses in `web/` to relative ones. The build stops if a line it replaces has changed.
-- The build also leaves out the Memory Objects link and asks search engines not to list the page.
+- `.github/workflows/pages.yml` runs on every push to `main`, so only Aaron merges. The repo's Pages source must stay set to GitHub Actions.
+- The repo is public because GitHub would not run the job for it as a private repo on Aaron's account (billing, 2026-12-22).
+- `scripts/build-site.mjs` makes the addresses relative, because the site sits in a subfolder. It also leaves out the Memory Objects link and asks search engines not to list the page. It stops if a line it replaces has changed.
 
 ## Where this code came from
 
-This is a copy of the globe maker from `~/memory-objects` on Aaron's Mac (commit `4693924`, 2026-12-22). Claude rebuilt it from that session's history because the Mac was offline. Bundled the same way, it gives a `globe.js` byte-for-byte equal to the published one, and `globe.css` is the same too. The page, styles, and modules in `web/globe/` keep their original paths, so changes can be copied back.
+Copied from `~/memory-objects` on Aaron's Mac (commit `4693924`, 2026-12-22). Claude rebuilt it from that session's history. Its bundle equalled the published `globe.js` byte for byte, and `globe.css` matched. Files in `web/globe/` keep their original paths, so changes can be copied back.
 
-Written for this repo, and not in the original: `server.mjs`, `package.json`, `tests/ball.jpg`, `scripts/build-site.mjs`, `.github/workflows/pages.yml`, this file, and the first lines of `tests/globe.mjs` (how it starts the server and the browser, and running one size at a time).
+Written for this repo: `server.mjs`, `package.json`, `tests/ball.jpg`, `scripts/build-site.mjs`, `.github/workflows/pages.yml`, this file, and the start-up lines of `tests/globe.mjs`.
 
-Not here: the rest of that project, the scripts that build the phone page, and Aaron's 11 object models. The models are family media. Never add them, or family photos, to this repo unless Aaron has said yes to that model.
+Not here: the rest of that project, the scripts that build the phone page, and Aaron's 11 object models. The models are family media. Never add them, or family photos, unless Aaron has said yes to that model.
 
 ## Commands
 
@@ -39,15 +37,15 @@ Not here: the rest of that project, the scripts that build the phone page, and A
 | Install | `npm install`, then `npx playwright install chromium` if Playwright has no browser |
 | Run | `npm run dev`, then open http://localhost:5391/globe.html |
 | Syntax check | `npm run check` |
-| Build the public site | `npm run build` writes `dist/`. Every push to `main` publishes it to GitHub Pages, so only Aaron merges |
+| Build the public site | `npm run build` writes `dist/` |
 | Browser checks | `node tests/globe.mjs screenshots/<folder>`. Add `desktop` or `phone` to run one size. Set `CHROMIUM_PATH` to use another Chromium |
 
-The original passed 214 of 214 on Aaron's Mac. This copy passed 210 of 214 on 2026-12-22 on a cloud machine with no graphics card (105 of 107 at each size). The same two checks failed at both sizes, and both come from drawing 3D in software:
+The original passed 214 of 214 on Aaron's Mac. This copy passed 210 of 214 on 2026-12-22 without a graphics card, and has not been run with one. Without one, expect these two failures at each size, and no others:
 
 - `a frame with 1,200 flakes takes under 34 ms`: 67 ms on phone, 133 ms on desktop.
-- `no errors`: only the browser's own "GPU stall due to ReadPixels" warnings, set off by the test's screenshots.
+- `no errors`: only "GPU stall due to ReadPixels" warnings. Read the text, because a new error would show here too.
 
-Expect those two on such a machine, and no others. Read the text of a `no errors` failure, because a new error would show there too. This copy has not been run on a computer with a graphics card. Without one, a run takes several minutes, so run `desktop` and `phone` at the same time.
+A run takes several minutes, so run `desktop` and `phone` at the same time.
 
 ## Files
 
