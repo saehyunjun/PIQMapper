@@ -4,6 +4,25 @@ A page where a person picks one of three snow globes, builds a scene inside it, 
 
 - The current task: `docs/UI_BRIEF.md`.
 - Sizes, sources, decisions, and limits: `docs/GLOBE.md`.
+- The live site: https://saehyunjun.github.io/PIQMapper/
+
+This repo and the site are public. Do not commit anything private.
+
+## Status
+
+Update this section at the end of each piece of work.
+
+- 2026-12-22: the maker was copied here and pull request 1 was merged.
+- 2026-12-22: the site went live on GitHub Pages. It loaded without errors at 1440 x 900 and 390 x 844. It has not been tried on a physical phone.
+- Not started: the 10 fixes in `docs/UI_BRIEF.md`.
+- Waiting for Aaron: whether any of his object models go on the public site. Until he says yes, none do.
+
+## Publishing
+
+- `.github/workflows/pages.yml` runs on every push to `main`. The repo's Pages source must stay set to GitHub Actions.
+- The repo is public because GitHub would not run the job, or serve Pages, for it as a private repo on Aaron's account as it was on 2026-12-22.
+- The site sits in a subfolder, so `scripts/build-site.mjs` changes the addresses in `web/` to relative ones. The build stops if a line it replaces has changed.
+- The build also leaves out the Memory Objects link and asks search engines not to list the page.
 
 ## Where this code came from
 
@@ -11,7 +30,7 @@ This is a copy of the globe maker from `~/memory-objects` on Aaron's Mac (commit
 
 Written for this repo, and not in the original: `server.mjs`, `package.json`, `tests/ball.jpg`, `scripts/build-site.mjs`, `.github/workflows/pages.yml`, this file, and the first lines of `tests/globe.mjs` (how it starts the server and the browser, and running one size at a time).
 
-Not here: the rest of that project, the scripts that build the phone page, and Aaron's 11 object models. The models are family media. Never add them, or family photos, to this repo.
+Not here: the rest of that project, the scripts that build the phone page, and Aaron's 11 object models. The models are family media. Never add them, or family photos, to this repo unless Aaron has said yes to that model.
 
 ## Commands
 

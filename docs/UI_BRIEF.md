@@ -2,12 +2,12 @@
 
 Written by Claude for Aaron on 2026-12-22, for Codex Astra 6.3 (high) or any other agent.
 
-Refine the interface of the snow globe maker. A person uses it to pick a globe, build a scene from 3D objects made from Aaron's photos of time with his children, and change the snow, base, glass, and light. All of it works today. The job is layout, hierarchy, states, and feel, on desktop and phone. Do not add features.
+Refine the interface of the snow globe maker. A person uses it to pick a globe, build a scene from 3D objects made from Aaron's photos, and change the snow, base, glass, and light. All of it works today. The job is layout, hierarchy, states, and feel, on desktop and phone. Do not add features.
 
 ### Start here
 
 1. Run `git status --short`. If there are changes you did not make, stop and tell Aaron.
-2. Create a branch from `patientlystudio/trusting-bell-zn63a2` named for yourself, such as `codex/globe-ui`. Until its pull request is merged, `main` does not hold this code.
+2. Create a branch from `main` named for yourself, such as `codex/globe-ui`.
 3. Read `AGENTS.md`, then `docs/GLOBE.md`.
 4. Run `npm install`, then `npm run dev`, and open http://localhost:5391/globe.html.
 5. Take "before" screenshots of all five tabs at 1440 x 900, 390 x 844, and 320 x 640.
@@ -53,7 +53,7 @@ Smaller points: the Snow tab labels one slider twice ("Amount", then "How much")
 
 ### Do not
 
-- Do not publish or deploy anything. Push only to your own branch in this private repo.
+- Do not publish or deploy anything. Push only to your own branch. This repo is public, so everything you push can be read by anyone.
 - Do not add family photos or 3D models to the repo.
 - Do not add a package or a framework.
 - Do not write new help text or taglines. If a label must change, list the old and new wording for Aaron.
