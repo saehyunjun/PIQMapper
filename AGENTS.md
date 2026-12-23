@@ -19,7 +19,7 @@ This repo and the site are public. Do not commit anything private.
 ## Publishing
 
 - `.github/workflows/pages.yml` runs on every push to `main`, so only Aaron merges. The repo's Pages source must stay set to GitHub Actions.
-- The repo is public because GitHub would not run the job for it as a private repo on Aaron's account (billing, 2026-12-22).
+- Keep the repo public: the publish job could not run while it was private (2026-12-22).
 - `scripts/build-site.mjs` makes the addresses relative, because the site sits in a subfolder. It also leaves out the Memory Objects link and asks search engines not to list the page. It stops if a line it replaces has changed.
 
 ## Where this code came from
