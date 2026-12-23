@@ -4,7 +4,7 @@ import { spawn } from 'node:child_process';
 import { mkdirSync, readFileSync } from 'node:fs';
 const only = process.argv[3], PORT = only === 'phone' ? 5396 : 5394, shots = process.argv[2] ?? 'screenshots/globe';
 mkdirSync(shots, { recursive: true });
-const srv = spawn(process.execPath, ['server.mjs', String(PORT)], { stdio: ['ignore', 'pipe', 'inherit'] });
+const srv = spawn(process.execPath, ['server.mjs', String(PORT), 'drawn'], { stdio: ['ignore', 'pipe', 'inherit'] });
 let passed = 0, total = 0;
 const ok = (name, v, got = '') => { total++; if (v) passed++; else console.log('FAIL', name, got); };
 try {

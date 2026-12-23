@@ -4,9 +4,11 @@
   "type": "module",
   "scripts": {
     "dev": "node server.mjs",
-    "check": "node --check server.mjs && node --check tests/globe.mjs && for f in web/model.js web/globe/*.js; do node --check $f || exit 1; done",
+    "check": "node --check server.mjs && for f in web/*.js web/globe/*.js scripts/*.mjs tests/*.mjs; do node --check $f || exit 1; done && python3 -m py_compile server.py maker/*.py scripts/*.py tests/*.py",
     "test": "node tests/globe.mjs screenshots/globe",
-    "build": "node scripts/build-site.mjs"
+    "build": "node scripts/build-site.mjs",
+    "maker": ".venv/bin/python server.py",
+    "test:maker": ".venv/bin/python -m unittest discover -s tests"
   },
   "devDependencies": {
     "@fontsource/rubik": "5.3.1",
