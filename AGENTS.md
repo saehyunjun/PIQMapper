@@ -15,6 +15,8 @@ This repo and the site are public. Do not commit anything private.
 
 **Keep these notes current.** Aaron's rule: update this file in the same piece of work, before you report it done. Record status, decisions, problems worth knowing, and what is open. Each time, also edit for length: merge repeats, replace outdated lines, and cut finished work to one line. Never cut an open question, a risk, or a decision that still holds.
 
+**Questions.** Ask Aaron a question only if the work stops without the answer, and say what it holds up. If it holds nothing up, mark it "Not critical" and carry on. (Aaron, 2026-12-27)
+
 - Done 2026-12-22: the globe maker, live on GitHub Pages. Not tried on a physical phone.
 - Done 2026-12-23: all 11 of Aaron's object models (his yes, 2026-12-23), and the photo-to-3D maker's code.
 - Not started: the 10 fixes in `docs/UI_BRIEF.md`.
