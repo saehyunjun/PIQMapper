@@ -91,3 +91,7 @@ A run takes several minutes, so run `desktop` and `phone` at the same time.
 - three.js ignores the camera's angle when it sizes points, so a flake's size in `web/globe/snow.js` is about four times its size on screen.
 - `server.mjs` adds the Rubik font to the page as it serves it. `web/globe.html` does not name the font file.
 - The lantern's outline follows a design patent that is active until 2035.
+
+## Project notes
+
+Notes live in this file and `docs/GLOBE.md`. Keep these notes current: update them before reporting work done, and edit them each time so they stay short. Never cut open questions, risks, or decisions that still hold. This covers all work, from the phone, iPad, Mac, or cloud. This repo is public, so leave private details out of them.
